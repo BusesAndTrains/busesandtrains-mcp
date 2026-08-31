@@ -15,5 +15,6 @@
     "departures",
     "journey-planning",
     "naptan"
-  ]
+  ],
+  "license": "MIT"
 }
