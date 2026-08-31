@@ -1,0 +1,19 @@
+{
+  "name": "buses-and-trains",
+  "description": "Live UK bus and train times, journey planning and rail fares for England, Scotland and Wales.",
+  "version": "0.1.0",
+  "author": "Buses & Trains",
+  "homepage": "https://busesandtrains.co.uk",
+  "category": "travel",
+  "keywords": [
+    "uk",
+    "united-kingdom",
+    "bus",
+    "train",
+    "rail",
+    "public-transport",
+    "departures",
+    "journey-planning",
+    "naptan"
+  ]
+}

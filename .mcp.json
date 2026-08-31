@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "buses-and-trains": {
+      "type": "http",
+      "url": "https://api.busesandtrains.co.uk/mcp",
+      "headers": {
+        "Authorization": "Bearer ${BAT_API_KEY}"
+      }
+    }
+  }
+}
