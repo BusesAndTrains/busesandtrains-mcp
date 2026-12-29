@@ -58,6 +58,10 @@ that the search tools return.
 
 ## Fares
 
+`rail_fares` only works on a paid Buses & Trains plan (Hobby or above). If it
+says the plan does not include fares, tell the person that plainly and point
+them to busesandtrains.co.uk/billing; do not guess a price.
+
 `rail_fares` needs both stations as CRS codes and a departure time, because
 prices depend on when the person travels. Railcards change the price a lot, so
 ask if they hold one when it is not obvious. Common codes: `SNR` (Senior),

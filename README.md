@@ -16,7 +16,7 @@ Backed by the [Buses & Trains API](https://busesandtrains.co.uk).
 | `rail_departures` | Live train departures from a station |
 | `rail_arrivals` | Live train arrivals at a station |
 | `plan_uk_journey` | Multi-modal journey plan |
-| `rail_fares` | Ticket prices, with railcard discounts |
+| `rail_fares` | Ticket prices, with railcard discounts (paid plans only) |
 | `live_buses_nearby` | Buses currently moving near a location |
 
 ## Scope
@@ -36,6 +36,10 @@ only the plugin bundle.
 
 Get a free key at [busesandtrains.co.uk](https://busesandtrains.co.uk), then add
 the plugin under App Settings → Plugins and set `BAT_API_KEY`.
+
+`rail_fares` needs a paid Buses & Trains plan (Hobby, GBP 5 a month, or above).
+On a free key it returns an error saying so; every other tool works on the free
+plan.
 
 Callers authenticate with their own key as a bearer token. The free tier allows
 300 requests a day; MCP protocol traffic is not metered, so one tool call costs
